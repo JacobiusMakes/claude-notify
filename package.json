@@ -1,0 +1,11 @@
+{
+  "name": "claude-notify",
+  "version": "1.0.0",
+  "description": "Desktop notifications for Claude Code — know when tasks finish, fail, or need input",
+  "type": "module",
+  "bin": { "claude-notify": "./bin/cli.js" },
+  "keywords": ["claude", "claude-code", "notifications", "macos", "hooks"],
+  "author": "JacobiusMakes",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/JacobiusMakes/claude-notify" }
+}
